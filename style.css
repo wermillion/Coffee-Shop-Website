@@ -228,6 +228,41 @@ body{
     box-sizing: border-box;
 }
 
+.github {
+    background-color:#d4c1b7;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.github img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50px;
+    transform: scale(1.0);
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.github a{
+    color: rgb(135, 40, 40);
+    text-decoration: none;
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+    
+}
+
+.github a:hover {
+    color: black;
+}
+
 @media screen and (max-width: 400px) {
 
     .header {
